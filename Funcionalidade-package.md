@@ -73,6 +73,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 - [`.bigbang/tests/test_pacote.py:test_migracao_do_framework_tem_a_versao_atual`](https://github.com/BrunodosSantosVaz/big-bang/blob/3716d0f808a1f8557f17345bf3aaebfc188a3a08/.bigbang/tests/test_pacote.py)
 - [`.bigbang/tests/test_pacote.py:test_versoes_publicadas_sem_passo_manual`](https://github.com/BrunodosSantosVaz/big-bang/blob/3716d0f808a1f8557f17345bf3aaebfc188a3a08/.bigbang/tests/test_pacote.py)
 - [`.bigbang/tests/test_pacote.py:test_toda_secao_tem_as_duas_partes`](https://github.com/BrunodosSantosVaz/big-bang/blob/3716d0f808a1f8557f17345bf3aaebfc188a3a08/.bigbang/tests/test_pacote.py)
+- [`.bigbang/tests/test_pacote.py:test_migracao_lida_do_target_sha_quando_root_desatualizado`](https://github.com/BrunodosSantosVaz/big-bang/blob/3716d0f808a1f8557f17345bf3aaebfc188a3a08/.bigbang/tests/test_pacote.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 

@@ -16,7 +16,7 @@ Os chamadores reúnem os fatos no GitHub (labels, sub-issues, PR, candidata, dec
 
 ## Fluxo principal
 
-states.problems(tipo, atual, alvo, fatos) devolve por que uma transição não é permitida (lista vazia libera); policy.approver(modo, portão, risco, contrato) devolve owner, agent ou blocked; receipts.render/parse grava e lê recibos idempotentes por event_id; locks.Locks adquire, renova, retoma e libera travas em refs/bigbang/locks/<recurso> com geração como token de cerca. `GitHub.pulls` pagina a listagem uma vez e normaliza os campos presentes em cada resposta em memória, sem fazer uma consulta individual para cada PR.
+states.problems(tipo, atual, alvo, fatos) devolve por que uma transição não é permitida (lista vazia libera); policy.approver(modo, portão, risco, contrato) devolve owner, agent ou blocked; receipts.render/parse grava e lê recibos idempotentes por event_id; locks.Locks adquire, renova, retoma e libera travas em refs/bigbang/locks/<recurso> com geração como token de cerca. `GitHub.pulls` pagina a listagem uma vez e normaliza os campos presentes em cada resposta em memória (reconhecendo PR mesclado tanto por `merged` quanto por `merged_at`), sem fazer uma consulta individual para cada PR.
 
 ## Validações
 

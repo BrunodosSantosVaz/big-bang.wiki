@@ -162,6 +162,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 - [`.bigbang/tests/test_delivery_v3.py:test_maintenance_dry_run_says_nothing_was_merged`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/tests/test_delivery_v3.py)
 - [`.bigbang/tests/test_delivery_v3.py:test_pending_warnings_are_written_before_the_milestone_closes`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/tests/test_delivery_v3.py)
 - [`.bigbang/tests/test_delivery_v3.py:test_publish_workflow_picks_only_numbered_candidates`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/tests/test_delivery_v3.py)
+- [`.bigbang/tests/test_delivery_v3.py:test_publish_check_accepts_already_merged_pull`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/tests/test_delivery_v3.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 

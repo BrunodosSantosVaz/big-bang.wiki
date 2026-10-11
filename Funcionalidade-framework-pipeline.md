@@ -16,7 +16,7 @@ O repositório deve ser BrunodosSantosVaz/big-bang. A configuração exclusiva `
 
 ## Fluxo principal
 
-`bb generate --framework` compõe os workflows v3 com prefixo bb-framework- e guarda de repositório em cada job. As skills e instruções iniciais continuam disponíveis no template. Antes da primeira escrita, o preparo exige manifesto documental válido, inventário completo de fontes rastreadas e não rastreadas e hashes atuais; manifesto ausente/inválido ou fonte sem cobertura recusa o corte. O corte grava a versão e `bb framework prepare` atualiza VERSION, o modelo, snapshots de clientes, workflows e CHECKSUMS. A candidata publica pacote reprodutível, arquivo .sha256, SBOM e atestação. A publicação passa pelo portão do fluxo agrupador e promove os mesmos bytes.
+`bb generate --framework` compõe os workflows v3 com prefixo bb-framework- e guarda de repositório em cada job. As skills e instruções iniciais continuam disponíveis no template. Antes da primeira escrita, o preparo exige manifesto documental válido, inventário completo de fontes rastreadas e não rastreadas e hashes atuais; manifesto ausente/inválido ou fonte sem cobertura recusa o corte. O corte grava a versão e `bb framework prepare` atualiza VERSION, o modelo, snapshots de clientes, workflows e CHECKSUMS. A candidata publica pacote reprodutível, arquivo .sha256, SBOM e atestação. A publicação passa pelo portão do fluxo agrupador e promove os mesmos bytes, lendo as notas de migração (`MIGRACAO.md`) a partir do diretório de conteúdo da release (`--content-dir`) ou do commit promovido no Git, aceitando PR já mesclado na verificação prévia para garantir reexecução idempotente.
 
 ## Validações
 
