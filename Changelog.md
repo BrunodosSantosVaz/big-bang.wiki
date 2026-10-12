@@ -130,6 +130,19 @@ anteriores estão em [MIGRACAO.md](https://github.com/BrunodosSantosVaz/big-bang
 
 ## [Não publicado]
 
+## [3.1.0] - 2026-10-12
+
+### Adicionado
+
+- Add custom project deployment target (#310)
+- Adaptador AWS S3 + CloudFront via OIDC (beta) (#317)
+
+### Corrigido
+
+- Configure git identity before version writes (#309)
+- Release publish idempotency, merged pull request normalization, and notes content directory (#315)
+- Validar o quadro único público (#320)
+
 ## [3.0.1] - 2026-10-11
 
 ### Adicionado
