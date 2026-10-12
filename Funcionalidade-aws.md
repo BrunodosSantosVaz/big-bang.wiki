@@ -44,7 +44,7 @@ Variáveis obrigatórias ausentes (`AWS_REGION`, `AWS_S3_BUCKET`, `AWS_CLOUDFRON
 Permissões mínimas na política IAM:
 - S3: `s3:ListBucket` no bucket e `s3:PutObject`, `s3:GetObject`, `s3:DeleteObject` nos objetos.
 - CloudFront: `cloudfront:CreateInvalidation` e `cloudfront:GetInvalidation` restritos à distribuição.
-- OIDC: `sts:AssumeRoleWithWebIdentity` restrito ao repositório GitHub via `repo:<OWNER>/<REPO>:*`.
+- OIDC: `sts:AssumeRoleWithWebIdentity` restrito aos ambientes protegidos `staging` e `producao` via `repo:<OWNER>/<REPO>:environment:staging` e `repo:<OWNER>/<REPO>:environment:producao`.
 
 ## Resultados
 
