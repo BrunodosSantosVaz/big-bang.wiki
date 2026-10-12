@@ -41,10 +41,11 @@ Variáveis obrigatórias ausentes (`AWS_REGION`, `AWS_S3_BUCKET`, `AWS_CLOUDFRON
 
 ## Permissões
 
-Permissões mínimas na política IAM:
-- S3: `s3:ListBucket` no bucket e `s3:PutObject`, `s3:GetObject`, `s3:DeleteObject` nos objetos.
-- CloudFront: `cloudfront:CreateInvalidation` e `cloudfront:GetInvalidation` restritos à distribuição.
-- OIDC: `sts:AssumeRoleWithWebIdentity` restrito aos ambientes protegidos `staging` e `producao` via `repo:<OWNER>/<REPO>:environment:staging` e `repo:<OWNER>/<REPO>:environment:producao`.
+Separação estrita por ambiente e permissões mínimas:
+- OIDC: `sts:AssumeRoleWithWebIdentity` com roles distintas por ambiente, restritas via `repo:<OWNER>/<REPO>:environment:<AMBIENTE>` (`staging` e `producao`).
+- S3: `s3:ListBucket` no bucket e `s3:PutObject`, `s3:DeleteObject` nos objetos (necessários para `aws s3 sync --delete`).
+- CloudFront: `cloudfront:CreateInvalidation` restrito à distribuição correspondente.
+- Não concede acesso de administração, permissões não utilizadas (`s3:GetObject`, `cloudfront:GetInvalidation`) nem ações curinga (`*`).
 
 ## Resultados
 
