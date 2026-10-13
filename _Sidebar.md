@@ -38,4 +38,4 @@
 - [Testes e entrega 2.0.1](Relatorio-de-testes-2-0-1)
 
 
-Versão documentada **3.0.0**. [Releases oficiais](https://github.com/BrunodosSantosVaz/big-bang/releases).
+Versão documentada **3.1.0**. [Releases oficiais](https://github.com/BrunodosSantosVaz/big-bang/releases).
