@@ -1,6 +1,6 @@
 # Referência da CLI
 
-Versão documentada 3.0.0. A CLI adota nomes em inglês como principais (ADR-0024), mantendo aliases em português totalmente funcionais para compatibilidade.
+Versão documentada 3.1.0. A CLI adota nomes em inglês como principais (ADR-0024), mantendo aliases em português totalmente funcionais para compatibilidade.
 
 ```text
 usage: bb [-h] [--root RAIZ] <comando> ...
