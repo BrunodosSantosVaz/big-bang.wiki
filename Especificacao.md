@@ -541,7 +541,7 @@ O Manual Projeto-GIT do dono (um documento de 14 partes) e o `docs/processo.md` 
 | `01-visao.md` | Papéis (dono decide; IAs executam e registram); vocabulário (épico, tarefa, teste do épico, documentação do épico, bug, sprint, versão, candidata, homologação, artefato, zona sensível, decisão do dono); ciclo de vida completo; onde vive cada coisa |
 | `02-fundacao.md` | F0 a F5 (seção 10), o que o dono decide em cada uma, como retomar |
 | `03-planejamento.md` | Ideia → Brainstorm → Backlog (decisão do dono) → Backlog Refinement → Validar protótipo → Próxima sprint; **Definition of Ready** do épico (seção 11.3); protótipo |
-| `04-paineis.md` | Os três painéis, colunas, campos, visões, quem move cada coluna (seção 11.1) |
+| `04-paineis.md` | O quadro único, colunas, campos, visões, quem move cada coluna (seção 11.1) |
 | `05-sprint.md` | Iniciar, rodar e encerrar a sprint; duração livre; campo *Sprint* |
 | `06-execucao.md` | Teste do épico, tarefas, documentação; **Definition of Done** da tarefa (seção 11.4); trava dos testes |
 | `07-branches-e-commits.md` | Modelo de branches (seção 11.5), nomes, Conventional Commits, PRs, merge commit (nunca squash nas branches de integração) |
@@ -790,8 +790,8 @@ Na v3, `bb init` cria o `bigbang.toml` em inglês configurado com `workflow.mode
 4. Ambiente `producao` com aprovação obrigatória do dono, aceitando só a `main`; no perfil deploy, também o ambiente `staging`.
 5. Rulesets em `main`, `develop` e `epico/*`: exigem PR e os checks `check`, `regras` e `seguranca`; bloqueiam force push e exclusão.
 6. No perfil deploy: credenciais do alvo, preferindo federação OIDC do GitHub com a nuvem quando o alvo permite (nada de chave fixa).
-7. Variáveis do repositório (`PROJETO_OWNER`, números dos painéis) e opções de merge (permitir *merge commit*; apagar branch após merge desligado, quem apaga é a esteira).
-Depois, a IA cria os três painéis com colunas, campos e visões, as labels completas (seção 11.2) e acrescenta as issues da Fundação já concluídas.
+7. Variáveis do repositório (`PROJETO_OWNER`, número do quadro único) e opções de merge (permitir *merge commit*; apagar branch após merge desligado, quem apaga é a esteira).
+Depois, a IA cria o quadro único com colunas, campos e visões, as labels completas (seção 11.2) e acrescenta as issues da Fundação já concluídas.
 
 **F5 · Esteira e esqueleto andante.** `bb gerar` monta `.github/`, `.agents/skills/`, `.claude/` e os blocos marcados a partir do framework e do `bigbang.toml` (removendo os workflows `bb-framework-*`). Todos os botões rodam com `simular=true`. Em seguida, um épico de verdade, "Esqueleto andante", segue o fluxo normal: estrutura de camadas da stack, health check, teste de arquitetura, a primeira RN com seu teste de aceite, e publicação em produção, incluindo um *Voltar versão* de teste no perfil deploy. A Fundação só termina quando esse ciclo fecha.
 
@@ -967,7 +967,7 @@ O procedimento é o comando **`bb claim <issue> <nome>`** (alias `bb assumir`):
 - `concurrency` por issue/PR/ref, sem cancelar o que está em andamento.
 - Todo botão tem `simular` (padrão `true`): mostra o plano e não altera nada.
 - Todo job é idempotente: rodar de novo não duplica nem quebra.
-- Variáveis: `PROJETO_OWNER`, `PROJETO_PLANEJAMENTO`, `PROJETO_EXECUCAO`, `PROJETO_BUGS`; segredo `PROJETO_TOKEN`.
+- Variáveis: `PROJETO_OWNER`, `PROJETO_QUADRO` (aceita `PROJECT_NUMBER`); segredo `PROJETO_TOKEN`.
 
 - Check obrigatório consolidado na v3: **`gate`** (unifica qualidade, testes e segurança).
 - Variáveis na v3: `PROJECT_OWNER`, `PROJECT_NUMBER`; segredo `PROJECT_TOKEN` no ambiente `production`. (No legado v2: `PROJETO_OWNER`, `PROJETO_PLANEJAMENTO`, `PROJETO_EXECUCAO`, `PROJETO_BUGS`).
@@ -1081,7 +1081,7 @@ São 20 skills. Seis rodam uma vez por projeto (Fundação); no dia a dia, umas 
 
 **`bb-design-kit`** — *F3: criar o design kit e o protótipo.* Passos: identidade, tokens, padrões de tela, componentes, protótipo navegável das telas principais, nível AA; iterar até o "aprovado". Nunca: usar cor ou fonte fora dos tokens no protótipo. Pronto: `DESIGN.md` e protótipo aprovados.
 
-**`bb-montar-github`** — *F4: guiar as permissões e montar painéis, labels, rulesets e ambientes.* Passos: a lista da seção 10/F4, um item por vez, conferindo cada um com `gh` antes do próximo; criar painéis e labels com os scripts; registrar números dos painéis no `bigbang.toml`. Pare: cada item que exige ação do dono. Nunca: pedir ou ver o valor de um token. Pronto: `bb status` lê os três painéis.
+**`bb-montar-github`** — *F4: guiar as permissões e montar painéis, labels, rulesets e ambientes.* Passos: a lista da seção 10/F4, um item por vez, conferindo cada um com `gh` antes do próximo; criar painéis e labels com os scripts; registrar números dos painéis no `bigbang.toml`. Pare: cada item que exige ação do dono. Nunca: pedir ou ver o valor de um token. Pronto: `bb status` lê o quadro único.
 
 **`bb-gerar`** — *F5 e quando o `bigbang.toml` mudar ou o framework for atualizado: gerar a camada gerada.* Passos: `bb gerar --simular`, mostrar o diff, `bb gerar`, `bb verificar`, PR com `revisao-humana`. Nunca: editar arquivo gerado à mão. Pronto: `bb verificar` verde.
 
