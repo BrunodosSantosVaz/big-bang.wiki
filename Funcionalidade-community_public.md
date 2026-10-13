@@ -34,7 +34,7 @@ Leitura usa permissões mínimas do repositório. Operações locais respeitam a
 
 Resultado esperado: Publicar as boas-vindas da IA sem duplicação e tornar painéis públicos somente após auditoria do conteúdo. O retorno e os arquivos afetados são conferidos pelos cenários rastreados abaixo; falha impede considerar a operação concluída.
 
-Projetos v3 usam um único quadro público: a chave `paineis.quadro` da configuração de comunidade substitui as três chaves `planejamento`, `execucao` e `bugs`, e a validação lê anonimamente só esse quadro. O formato anterior com três painéis continua aceito para sistemas que ainda o usam. O quadro único precisa estar público (somente leitura) depois da auditoria do conteúdo.
+Projetos v3 usam exclusivamente um único quadro público (`paineis.quadro`), lendo anonimamente apenas esse quadro. O quadro único precisa estar público (somente leitura) depois da auditoria do conteúdo.
 
 ## Referência da implementação
 
@@ -73,7 +73,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 - [`.bigbang/tests/test_community_public.py:test_existing_text_requires_reviewed_audit_before_becoming_public`](https://github.com/BrunodosSantosVaz/big-bang/blob/21eebbb0dab96eaee455ec4a6e291384dc1e81c5/.bigbang/tests/test_community_public.py)
 - [`.bigbang/tests/test_community_public.py:test_empty_existing_board_with_sensitive_custom_field_needs_audit`](https://github.com/BrunodosSantosVaz/big-bang/blob/21eebbb0dab96eaee455ec4a6e291384dc1e81c5/.bigbang/tests/test_community_public.py)
 - [`.bigbang/tests/test_community_public.py:test_single_board_reads_only_that_board`](https://github.com/BrunodosSantosVaz/big-bang/blob/21eebbb0dab96eaee455ec4a6e291384dc1e81c5/.bigbang/tests/test_community_public.py)
-- [`.bigbang/tests/test_community_public.py:test_three_board_layout_still_reads_all_three`](https://github.com/BrunodosSantosVaz/big-bang/blob/21eebbb0dab96eaee455ec4a6e291384dc1e81c5/.bigbang/tests/test_community_public.py)
+- [`.bigbang/tests/test_community_public.py:test_three_board_layout_refused_only_quadro_allowed`](https://github.com/BrunodosSantosVaz/big-bang/blob/21eebbb0dab96eaee455ec4a6e291384dc1e81c5/.bigbang/tests/test_community_public.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 

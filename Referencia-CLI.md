@@ -1288,7 +1288,7 @@ options:
   --published, --publicada
                         exige publicação confirmada no HEAD oficial da Wiki
   --community, --comunidade
-                        confere Discussions e visibilidade dos três painéis
+                        confere Discussions e visibilidade do quadro único
 ```
 
 ### bb docs publish
