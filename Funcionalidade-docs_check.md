@@ -16,7 +16,7 @@ Repositório e raiz corretos, versão instalada e configuração compatível. Pa
 
 ## Fluxo principal
 
-Percorrer documentos locais permitidos, verificar navegação; em público exigir README breve, Wiki, Discussions e painéis; validar o manifesto canônico.
+Percorrer documentos locais permitidos, verificar navegação; em público exigir README de apresentação (até 3.000 palavras), Wiki, Discussions e painéis; validar o manifesto canônico.
 
 ## Validações
 
