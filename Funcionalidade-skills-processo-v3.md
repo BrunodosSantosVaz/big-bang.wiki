@@ -20,7 +20,7 @@ O gerador junta .bigbang/skills/ e, nos projetos v3, .bigbang/pipeline/skills/ (
 
 ## Validações
 
-Toda skill v3 sobrepõe uma skill legada ou é exclusiva da v3 (bb-reject); nenhuma skill v3 cita o fluxo legado (branch de épico, Iniciar sprint, bb assumir, Integrar release); toda referência a um processo v3 existe.
+O processo de execução termina com saída limpa: posse liberada, cópias locais criadas pela IA removidas só depois de conferir alterações pendentes e commits fora do remoto, branches mescladas apagadas e issues concluídas fechadas. Toda skill v3 sobrepõe uma skill legada ou é exclusiva da v3 (bb-reject); nenhuma skill v3 cita o fluxo legado (branch de épico, Iniciar sprint, bb assumir, Integrar release); toda referência a um processo v3 existe.
 
 ## Alternativas e erros
 

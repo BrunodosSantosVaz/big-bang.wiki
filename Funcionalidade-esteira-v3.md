@@ -16,7 +16,7 @@ bigbang.toml com workflow.model = grouping; segredo PROJECT_TOKEN e variável PR
 
 ## Fluxo principal
 
-O gerador compõe esteira/sempre, pipeline/core e pipeline/profiles/<perfil>; o CI roda check, rules e security e o job gate interpreta os resultados (pulado só quando não se aplica); os botões chamam os comandos bb da v3; o AGENTS.md recebe o bloco de pipeline/AGENTS.base.md. No botão Cut release, a identidade do bot é configurada no branch de release antes dos comandos que gravam a versão e o changelog.
+O gerador compõe esteira/sempre, pipeline/core e pipeline/profiles/<perfil>; o CI roda check, rules e security e o job gate interpreta os resultados (pulado só quando não se aplica); os botões chamam os comandos bb da v3; o AGENTS.md recebe o bloco de pipeline/AGENTS.base.md, que manda a IA encerrar sem deixar nada para trás: remover as cópias locais que criou (git worktree, clones extras) depois de conferir que não há alteração pendente nem commit fora do remoto (e salvar o que houver em patch, bundle ou arquivo compactado), apagar as branches mescladas e fechar as issues concluídas. No botão Cut release, a identidade do bot é configurada no branch de release antes dos comandos que gravam a versão e o changelog.
 
 ## Validações
 
